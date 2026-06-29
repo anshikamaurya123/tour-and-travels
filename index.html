@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anshika Tour and Travel | Crafting Unforgettable Journeys Across India</title>
+  <meta name="description" content="Anshika Tour and Travel - Over 15 years of excellence crafting premium, aesthetic tours across India. Explore Shimla, Manali, Rishikesh, Meghalaya, Kashmir, and snowy mountain vistas with 100% safety and luxury.">
+  <meta name="keywords" content="Anshika Tour and Travel, Kashmir tours, Manali snowfall, Shimla package, Rishikesh rafting, Meghalaya tour, luxury travel India">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       1. NAVIGATION BAR
+       ========================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo">
+        <div class="brand-icon">
+          <i class="fa-solid => fa-compass"></i>
+        </div>
+        <div>
+          <span>Anshika</span>
+          <span style="color: var(--primary-gold); font-size: 0.85em; display: block; font-family: var(--font-body); font-weight: 600; letter-spacing: 0.1em;">TOUR & TRAVEL</span>
+        </div>
+      </a>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#destinations" class="nav-link">Destinations</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#gallery" class="nav-link">Aesthetic Views</a></li>
+        <li><a href="#reviews" class="nav-link">Happy Travelers</a></li>
+        <li><a href="#contact" class="nav-link">Contact Us</a></li>
+      </ul>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <a href="#contact" class="btn btn-gold open-booking-btn">
+          <i class="fa-solid fa-paper-plane"></i> Book Tour
+        </a>
+        <div class="mobile-toggle" id="mobileToggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       2. HERO SECTION
+       ========================================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80" alt="Himalayan Snow Peaks Landscape">
+    </div>
+    <div class="hero-overlay"></div>
+    
+    <div class="container hero-content">
+      <div class="hero-subtitle-tag">
+        <i class="fa-solid fa-award"></i> 15+ Years of Travel Excellence
+      </div>
+      <h1 class="heading-lg hero-title">
+        Discover Paradise On Earth With <span class="text-gold">Anshika Travels</span>
+      </h1>
+      <p class="hero-description">
+        Immerse yourself in breathtaking Himalayan snowfalls, tranquil Kashmir lakes, mystical Meghalaya waterfalls, and adrenaline-filled Rishikesh adventures crafted with perfection.
+      </p>
+
+      <!-- Quick Booking Search Bar -->
+      <div class="search-box-wrap">
+        <form id="heroSearchForm" onsubmit="event.preventDefault(); document.getElementById('destinations').scrollIntoView({behavior:'smooth'});">
+          <div class="search-box-grid">
+            <div class="search-item">
+              <label><i class="fa-solid fa-location-dot"></i> Destination</label>
+              <select id="searchDest">
+                <option value="all">All Aesthetic Places</option>
+                <option value="kashmir">Kashmir (Paradise on Earth)</option>
+                <option value="manali">Manali (Snowfall Wonderland)</option>
+                <option value="shimla">Shimla (Pine Hills & Ridge)</option>
+                <option value="rishikesh">Rishikesh (Spiritual Rafting)</option>
+                <option value="meghalaya">Meghalaya (Abode of Clouds)</option>
+              </select>
+            </div>
+            
+            <div class="search-item">
+              <label><i class="fa-solid fa-calendar-days"></i> Travel Month</label>
+              <select>
+                <option>July 2026</option>
+                <option>August 2026</option>
+                <option>September 2026</option>
+                <option>October - Winter Snow Special</option>
+              </select>
+            </div>
+
+            <div class="search-item">
+              <label><i class="fa-solid fa-user-group"></i> Travelers</label>
+              <select>
+                <option>Solo Adventure</option>
+                <option>Couple Getaway</option>
+                <option>Family Tour (3-5)</option>
+                <option>Group Experience (6+)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-gold" style="height: 100%; padding: 16px 32px;">
+              <i class="fa-solid fa-magnifying-glass"></i> Explore Packages
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="trust-badges">
+        <div class="trust-badge-item">
+          <i class="fa-solid fa-star"></i>
+          <span>4.9/5 Rating (5,000+ Reviews)</span>
+        </div>
+        <div class="trust-badge-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>100% Verified Safety</span>
+        </div>
+        <div class="trust-badge-item">
+          <i class="fa-solid fa-headset"></i>
+          <span>24/7 Personal Concierge</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       3. DESTINATIONS SHOWCASE
+       ========================================== -->
+  <section class="section-padding" id="destinations">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="badge-subtitle"><i class="fa-solid fa-mountain-sun"></i> Premium Destinations</span>
+        <h2 class="heading-md">Handcrafted Journeys To <span class="text-gold">India's Most Aesthetic Places</span></h2>
+        <p class="section-desc">From majestic snow-capped Himalayan peaks to lush emerald cloud valleys, explore our iconic handpicked tour packages.</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="tab-btn active" data-filter="all">All Experiences</button>
+        <button class="tab-btn" data-filter="snow">Snowfall & Valleys</button>
+        <button class="tab-btn" data-filter="mountains">Mountain Escapes</button>
+        <button class="tab-btn" data-filter="spiritual">Spiritual & Adventure</button>
+        <button class="tab-btn" data-filter="northeast">Exotic North-East</button>
+      </div>
+
+      <!-- Destinations Cards Grid -->
+      <div class="destinations-grid">
+        
+        <!-- 1. Kashmir -->
+        <div class="dest-card" data-category="snow">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1566837945700-30057527ade0?auto=format&fit=crop&w=1000&q=80" alt="Kashmir Dal Lake Shikara">
+            <span class="dest-tag">Most Popular</span>
+            <span class="dest-rating"><i class="fa-solid fa-star"></i> 5.0</span>
+          </div>
+          <div class="dest-content">
+            <h3 class="heading-sm dest-title">Kashmir: Heaven on Earth</h3>
+            <p class="dest-desc">Experience romantic Shikara rides on Dal Lake, stay in luxury houseboats, and witness Gulmarg's snow wonderland.</p>
+            <div class="dest-meta">
+              <span class="meta-item"><i class="fa-solid fa-clock"></i> 6 Days / 5 Nights</span>
+              <span class="meta-item"><i class="fa-solid fa-snowflake"></i> Snow & Lake Views</span>
+            </div>
+            <div class="dest-footer">
+              <div class="dest-price">
+                <span class="price-label">Starting From</span>
+                <span class="price-val">₹24,999</span>
+              </div>
+              <button class="btn btn-glass open-booking-btn" data-dest="Kashmir: Heaven on Earth">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Manali -->
+        <div class="dest-card" data-category="snow">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1597074866923-dc058865e053?auto=format&fit=crop&w=1000&q=80" alt="Manali Snow Solang Valley">
+            <span class="dest-tag">Snow Special</span>
+            <span class="dest-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <div class="dest-content">
+            <h3 class="heading-sm dest-title">Manali & Solang Snowfall Express</h3>
+            <p class="dest-desc">Feel the adrenaline in Solang Valley snowfall, enjoy cozy log cabins, night bonfires, and Atal Tunnel drives.</p>
+            <div class="dest-meta">
+              <span class="meta-item"><i class="fa-solid fa-clock"></i> 5 Days / 4 Nights</span>
+              <span class="meta-item"><i class="fa-solid fa-person-skiing"></i> Snow Sports Included</span>
+            </div>
+            <div class="dest-footer">
+              <div class="dest-price">
+                <span class="price-label">Starting From</span>
+                <span class="price-val">₹18,500</span>
+              </div>
+              <button class="btn btn-glass open-booking-btn" data-dest="Manali Snowfall Express">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Shimla -->
+        <div class="dest-card" data-category="mountains">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1000&q=80" alt="Shimla Pine Hills Ridge">
+            <span class="dest-tag">Heritage Escape</span>
+            <span class="dest-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <div class="dest-content">
+            <h3 class="heading-sm dest-title">Shimla & Kufri Pine Retreat</h3>
+            <p class="dest-desc">Stroll along the historic Mall Road and Ridge, witness colonial pine forests, and enjoy apple orchard walks.</p>
+            <div class="dest-meta">
+              <span class="meta-item"><i class="fa-solid fa-clock"></i> 4 Days / 3 Nights</span>
+              <span class="meta-item"><i class="fa-solid fa-tree"></i> Pine Trails & Ridge</span>
+            </div>
+            <div class="dest-footer">
+              <div class="dest-price">
+                <span class="price-label">Starting From</span>
+                <span class="price-val">₹14,999</span>
+              </div>
+              <button class="btn btn-glass open-booking-btn" data-dest="Shimla & Kufri Retreat">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Rishikesh -->
+        <div class="dest-card" data-category="spiritual">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1000&q=80" alt="Rishikesh River Rafting Sunset">
+            <span class="dest-tag">Adventure & Soul</span>
+            <span class="dest-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <div class="dest-content">
+            <h3 class="heading-sm dest-title">Rishikesh: Rafting & Soul Healing</h3>
+            <p class="dest-desc">Thrill yourself with Grade-IV white water rafting on the holy Ganges and rejuvenate with divine Ganga Aarti sunsets.</p>
+            <div class="dest-meta">
+              <span class="meta-item"><i class="fa-solid fa-clock"></i> 3 Days / 2 Nights</span>
+              <span class="meta-item"><i class="fa-solid fa-water"></i> Rafting & Camping</span>
+            </div>
+            <div class="dest-footer">
+              <div class="dest-price">
+                <span class="price-label">Starting From</span>
+                <span class="price-val">₹9,999</span>
+              </div>
+              <button class="btn btn-glass open-booking-btn" data-dest="Rishikesh Rafting & Soul">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Meghalaya -->
+        <div class="dest-card" data-category="northeast">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1000&q=80" alt="Meghalaya Dawki River Waterfalls">
+            <span class="dest-tag">Nature Wonder</span>
+            <span class="dest-rating"><i class="fa-solid fa-star"></i> 5.0</span>
+          </div>
+          <div class="dest-content">
+            <h3 class="heading-sm dest-title">Meghalaya: Abode of Clouds</h3>
+            <p class="dest-desc">Sail on crystal-transparent rivers in Dawki, explore Cherrapunji waterfalls, and walk ancient Living Root Bridges.</p>
+            <div class="dest-meta">
+              <span class="meta-item"><i class="fa-solid fa-clock"></i> 6 Days / 5 Nights</span>
+              <span class="meta-item"><i class="fa-solid fa-cloud-sun"></i> Crystal Rivers & Falls</span>
+            </div>
+            <div class="dest-footer">
+              <div class="dest-price">
+                <span class="price-label">Starting From</span>
+                <span class="price-val">₹22,999</span>
+              </div>
+              <button class="btn btn-glass open-booking-btn" data-dest="Meghalaya Abode of Clouds">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Himalayan Camping Special -->
+        <div class="dest-card" data-category="mountains">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=80" alt="Luxury Mountain Bonfire Camping">
+            <span class="dest-tag">Luxury Camping</span>
+            <span class="dest-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <div class="dest-content">
+            <h3 class="heading-sm dest-title">Starry Himalayan Glamping Expedition</h3>
+            <p class="dest-desc">Sleep under a million stars in geodesic dome tents with live acoustic music, gourmet BBQ, and mountain views.</p>
+            <div class="dest-meta">
+              <span class="meta-item"><i class="fa-solid fa-clock"></i> 4 Days / 3 Nights</span>
+              <span class="meta-item"><i class="fa-solid fa-campground"></i> Starry Sky Domes</span>
+            </div>
+            <div class="dest-footer">
+              <div class="dest-price">
+                <span class="price-label">Starting From</span>
+                <span class="price-val">₹16,500</span>
+              </div>
+              <button class="btn btn-glass open-booking-btn" data-dest="Himalayan Glamping Expedition">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       4. ABOUT US SECTION
+       ========================================== -->
+  <section class="section-padding" id="about" style="background: rgba(255, 255, 255, 0.015); border-top: 1px solid var(--border-glass); border-bottom: 1px solid var(--border-glass);">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-box">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=80" alt="Travelers in Mountains View" class="about-main-img">
+          <div class="about-experience-badge">
+            <div class="exp-num">15+</div>
+            <div class="exp-text">Years of Royal Hospitality</div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="badge-subtitle" style="align-self: flex-start;"><i class="fa-solid fa-building"></i> Our Story & Legacy</span>
+          <h2 class="heading-md">Welcome To <span class="text-gold">Anshika Tour And Travel</span></h2>
+          <p style="color: var(--text-muted); font-size: 1.1rem;">
+            For over 15 years, Anshika Tour and Travel has stood as a beacon of excellence in curated luxury tourism across India. Founded with a single-minded passion to share the magical beauty of our mountains, rivers, and cultural sanctuaries, we create soulful journeys that stay in your heart forever.
+          </p>
+          <p style="color: var(--text-muted); font-size: 1rem;">
+            Whether you crave capturing pristine snowfall in Manali, floating peacefully on Kashmir's Dal Lake, trekking through Meghalaya's living bridges, or experiencing thrilling river rafting in Rishikesh, our veteran travel curators meticulously plan every single detail—from luxury stays to seamless transit.
+          </p>
+
+          <div class="features-list">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-route"></i></div>
+              <div>
+                <div class="feature-title">Tailor-Made Itineraries</div>
+                <div class="feature-desc">100% customized tour plans tailored to your speed and comfort.</div>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-hotel"></i></div>
+              <div>
+                <div class="feature-title">Luxury Verified Stays</div>
+                <div class="feature-desc">5-star resorts, cozy wooden chalets, and heritage houseboats.</div>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-user-shield"></i></div>
+              <div>
+                <div class="feature-title">Complete Safety Guarantee</div>
+                <div class="feature-desc">Professional local guides and certified mountain drivers.</div>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+              <div>
+                <div class="feature-title">Transparent Pricing</div>
+                <div class="feature-desc">Zero hidden charges with all-inclusive premium packages.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       5. AESTHETIC GALLERY & TRAVELER MOMENTS
+       ========================================== -->
+  <section class="section-padding" id="gallery">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="badge-subtitle"><i class="fa-solid fa-camera-retro"></i> Aesthetic Views & Memories</span>
+        <h2 class="heading-md">Capturing Pure Joy & <span class="text-gold">Breathtaking Vistas</span></h2>
+        <p class="section-desc">Look at real snapshots of our happy travelers enjoying snowfalls, mountain summits, river rafts, and serene sunsets.</p>
+      </div>
+
+      <div class="gallery-grid">
+        
+        <!-- Item 1: Happy Travelers in Snow -->
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1000&q=80" alt="Happy People Enjoying Snowfall">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Happy Travelers Enjoying Snowfall</h4>
+            <span class="gallery-location"><i class="fa-solid fa-location-dot"></i> Solang Valley, Manali</span>
+          </div>
+        </div>
+
+        <!-- Item 2: Kashmir Shikara Aesthetic -->
+        <div class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1566837945700-30057527ade0?auto=format&fit=crop&w=1000&q=80" alt="Kashmir Dal Lake Reflections">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Mirror Reflections on Dal Lake</h4>
+            <span class="gallery-location"><i class="fa-solid fa-location-dot"></i> Srinagar, Kashmir</span>
+          </div>
+        </div>
+
+        <!-- Item 3: Snowfall Walk -->
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?auto=format&fit=crop&w=1000&q=80" alt="Snowy Pines Winter Walk">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Magical Snowfall Trail</h4>
+            <span class="gallery-location"><i class="fa-solid fa-location-dot"></i> Gulmarg, Kashmir</span>
+          </div>
+        </div>
+
+        <!-- Item 4: Rishikesh Rafting Joy -->
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=1000&q=80" alt="River Rafting Adventure">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">High Energy White Water Rafting</h4>
+            <span class="gallery-location"><i class="fa-solid fa-location-dot"></i> Shivpuri, Rishikesh</span>
+          </div>
+        </div>
+
+        <!-- Item 5: Meghalaya Crystal River -->
+        <div class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1000&q=80" alt="Transparent River Meghalaya">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Floating Boats in Crystal Water</h4>
+            <span class="gallery-location"><i class="fa-solid fa-location-dot"></i> Dawki, Meghalaya</span>
+          </div>
+        </div>
+
+        <!-- Item 6: Mountain Bonfire Camping -->
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=80" alt="Starry Mountain Bonfire Night">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Cozy Bonfire Under Starry Sky</h4>
+            <span class="gallery-location"><i class="fa-solid fa-location-dot"></i> Shimla Hills</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       6. HAPPY TRAVELERS & REVIEWS
+       ========================================== -->
+  <section class="section-padding" id="reviews" style="background: rgba(255, 255, 255, 0.015);">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="badge-subtitle"><i class="fa-solid fa-comments"></i> Real Traveler Stories</span>
+        <h2 class="heading-md">Loved By Thousands Of <span class="text-gold">Happy Adventurers</span></h2>
+        <p class="section-desc">Here is what our guests have to say about their unforgettable moments with Anshika Tour and Travel.</p>
+      </div>
+
+      <div class="reviews-grid">
+        
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-quote">
+            "Our trip to Manali during snowfall was absolute magic! Anshika Travels organized the cozy hotel, cab drivers, and snow suits perfectly. We didn't have to worry about anything!"
+          </p>
+          <div class="reviewer-profile">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Ritu Sharma" class="reviewer-avatar">
+            <div>
+              <div class="reviewer-name">Ritu & Priyesh Sharma</div>
+              <div class="reviewer-tour">Manali Snowfall Special Tour</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-quote">
+            "Kashmir was a dream destination for our family. The Shikara ride at sunset on Dal Lake and snow sledding in Gulmarg were captured so beautifully. 15 years experience really shows!"
+          </p>
+          <div class="reviewer-profile">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Vikramaditya Verma" class="reviewer-avatar">
+            <div>
+              <div class="reviewer-name">Vikramaditya Verma</div>
+              <div class="reviewer-tour">Kashmir Paradise Tour</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-quote">
+            "Rishikesh river rafting and riverside camping under the night stars was the best college group trip ever. Everything was safe, professional, and super aesthetic!"
+          </p>
+          <div class="reviewer-profile">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Ananya Roy" class="reviewer-avatar">
+            <div>
+              <div class="reviewer-name">Ananya Roy & Friends</div>
+              <div class="reviewer-tour">Rishikesh Adventure Weekend</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       7. CONTACT US SECTION
+       ========================================== -->
+  <section class="section-padding" id="contact">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="badge-subtitle"><i class="fa-solid fa-envelope"></i> Get In Touch</span>
+        <h2 class="heading-md">Plan Your Next <span class="text-gold">Dream Vacation</span> With Us</h2>
+        <p class="section-desc">Reach out to our expert tour curators today and let us craft a personalized itinerary tailored to your dream aesthetic.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-wrap">
+          <div class="contact-card">
+            <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-detail">
+              <label>Call / WhatsApp Concierge</label>
+              <p>+91 98765 43210 / +91 91234 56789</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon-box"><i class="fa-solid fa-paper-plane"></i></div>
+            <div class="contact-detail">
+              <label>Email Support</label>
+              <p>info@anshikatourandtravel.com</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-detail">
+              <label>Headquarter Office</label>
+              <p>Suite 405, Royal Horizon Tower, Connaught Place, New Delhi, India</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon-box"><i class="fa-solid fa-clock"></i></div>
+            <div class="contact-detail">
+              <label>Working Hours</label>
+              <p>Monday – Sunday: 9:00 AM – 9:00 PM (24/7 Helpline)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-box">
+          <form id="contactForm">
+            <h3 class="heading-sm" style="margin-bottom: 20px;">Send Us A Direct Message</h3>
+            
+            <div class="form-group">
+              <label>Your Full Name</label>
+              <input type="text" class="form-control" placeholder="e.g. Anshika Maurya" required>
+            </div>
+
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" class="form-control" placeholder="e.g. anshika@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label>Phone Number (WhatsApp)</label>
+              <input type="tel" class="form-control" placeholder="+91 9876543210" required>
+            </div>
+
+            <div class="form-group">
+              <label>Interested Destination</label>
+              <select class="form-control">
+                <option>Kashmir Special Tour</option>
+                <option>Manali Snowfall & Solang</option>
+                <option>Shimla & Kufri Retreat</option>
+                <option>Rishikesh Adventure & Rafting</option>
+                <option>Meghalaya Waterfall Explorer</option>
+                <option>Custom Multi-City Package</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Special Requests / Travel Dates</label>
+              <textarea class="form-control" placeholder="Tell us about your expected dates, number of travelers, and favorite activities..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold" style="width: 100%; padding: 16px;">
+              <i class="fa-solid fa-paper-plane"></i> Send Travel Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       8. FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#home" class="brand-logo" style="margin-bottom: 15px; display: inline-flex;">
+            <div class="brand-icon"><i class="fa-solid fa-compass"></i></div>
+            <div>
+              <span>Anshika</span>
+              <span style="color: var(--primary-gold); font-size: 0.8em; display: block; font-family: var(--font-body); font-weight: 600;">TOUR & TRAVEL</span>
+            </div>
+          </a>
+          <p>Over 15 years creating aesthetic, luxurious, and memorable tour packages across India's most enchanting destinations.</p>
+          <div style="display: flex; gap: 15px; margin-top: 20px; color: var(--primary-gold-light); font-size: 1.2rem;">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us (15+ Yrs)</a></li>
+            <li><a href="#destinations">Popular Tours</a></li>
+            <li><a href="#gallery">Aesthetic Gallery</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Top Places</h4>
+          <ul class="footer-links">
+            <li><a href="#destinations">Kashmir Valleys</a></li>
+            <li><a href="#destinations">Manali Snowfall</a></li>
+            <li><a href="#destinations">Shimla Pine Ridge</a></li>
+            <li><a href="#destinations">Rishikesh Rafting</a></li>
+            <li><a href="#destinations">Meghalaya Lakes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">VIP Newsletter</h4>
+          <p>Subscribe to receive secret discount offers on winter snowfall tours!</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+            <input type="email" class="form-control" placeholder="Your email..." required>
+            <button type="submit" class="btn btn-gold" style="padding: 12px 20px;"><i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Anshika Tour and Travel. All Rights Reserved. Crafted with ❤️ for aesthetic explorers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       9. MODALS (LIGHTBOX & BOOKING)
+       ========================================== -->
+  <!-- Lightbox Modal -->
+  <div class="modal" id="lightboxModal">
+    <div class="modal-content lightbox-content">
+      <span class="modal-close" id="closeLightbox">&times;</span>
+      <img src="" id="lightboxImg" alt="Full View">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- Booking Inquiry Modal -->
+  <div class="modal" id="bookingModal">
+    <div class="modal-content">
+      <span class="modal-close" id="closeBooking">&times;</span>
+      <h3 class="heading-sm" style="margin-bottom: 10px;">Quick Tour Booking</h3>
+      <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">Fill in your details to reserve your slot with our 15+ year travel curators.</p>
+      
+      <form id="bookingForm">
+        <div class="form-group">
+          <label>Selected Destination</label>
+          <select class="form-control" id="modalDestSelect">
+            <option value="Kashmir: Heaven on Earth">Kashmir: Heaven on Earth</option>
+            <option value="Manali Snowfall Express">Manali Snowfall Express</option>
+            <option value="Shimla & Kufri Retreat">Shimla & Kufri Retreat</option>
+            <option value="Rishikesh Rafting & Soul">Rishikesh Rafting & Soul</option>
+            <option value="Meghalaya Abode of Clouds">Meghalaya Abode of Clouds</option>
+            <option value="Himalayan Glamping Expedition">Himalayan Glamping Expedition</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" class="form-control" placeholder="Enter name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" class="form-control" placeholder="Enter contact number" required>
+        </div>
+
+        <div class="form-group">
+          <label>Approximate Departure Month</label>
+          <input type="text" class="form-control" placeholder="e.g. Next month / Winter holidays" required>
+        </div>
+
+        <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 10px;">Confirm Booking Inquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
